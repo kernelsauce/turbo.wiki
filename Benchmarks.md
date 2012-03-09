@@ -1,7 +1,8 @@
-nonsence_httpserver_test.lua on a Lenovo Thinkpad W510 laptop running with LuaJIT on Ubuntu 11.10 gives this output from: 
+nonsence_httpserver_test.lua on a Lenovo Thinkpad W510 laptop running with LuaJIT on Ubuntu 11.10:
 
 > ab -n10000 -c1000 127.0.0.1:8888/
 
+Output:
 
 > Server Hostname:        127.0.0.1
 > Server Port:            8888
